@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodBoard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+        <div class="logo">MoodBoard</div>
+        
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <ul id="nav-links">
+            <li><a href="#moods">Moods</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1 id="title">How are you feeling?</h1>
+        <p id="subtitle">Pick a mood</p>
+    </div>
+
+    <div class="mood-selector" id="moods">
+        <button class="mood-btn" onclick="setMood('happy')">Happy</button>
+        <button class="mood-btn" onclick="setMood('calm')">Calm</button>
+        <button class="mood-btn" onclick="setMood('energetic')">Energetic</button>
+    </div>
+
+    <div class="cards-section" id="gallery">
+        <h2 id="gallery-title">Gallery</h2>
+        <div class="cards-container" id="cards"></div>
+    </div>
+
+    <div class="quote-section">
+        <div class="quote-box" id="quote">Select a mood</div>
+        <button class="quote-btn" onclick="changeQuote()">New Quote</button>
+    </div>
+
+    <footer>MoodBoard | made by Ahmed Shaban | 2026</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
